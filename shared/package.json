@@ -1,0 +1,17 @@
+{
+  "name": "@trading-platform/shared",
+  "version": "1.0.0",
+  "description": "Shared types and utilities for trading platform microservices",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "keywords": ["trading", "shared", "types"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
